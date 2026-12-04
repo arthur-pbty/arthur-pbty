@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.exemple
+
+# Bases de données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/sftp.json
