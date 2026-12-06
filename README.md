@@ -23,7 +23,6 @@
 
 ## 🛠️ Projets open source
 
-- **[homelab](https://github.com/arthur-pbty/homelab)** : mon infrastructure as code (Proxmox, Terraform, Ansible, Docker)
 - **[HomeFlow](https://github.com/arthur-pbty/HomeFlow)** : app iOS pour organiser le ménage, seul ou en famille (SwiftUI, SwiftData)
 - **[appAmenagement](https://github.com/arthur-pbty/appAmenagement)** : app iOS de plans d'intérieur 2D à l'échelle (SwiftUI)
 - **[flint](https://github.com/arthur-pbty/flint)** : template Discord.js avec commandes slash, multi-langue et variables dynamiques
