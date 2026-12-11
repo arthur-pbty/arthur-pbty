@@ -21,14 +21,13 @@
 
 ### `01 / SUR L'EAU` — La voile. Régater. Apprendre. Recommencer.
 
-Sur l'eau, je cherche le bon choix au bon moment. Objectif à long terme : **tacticien à bord d'un TP52**. En attendant, j'accumule les expériences et les milles.
+Sur l'eau, je cherche le bon choix au bon moment. Chaque entraînement et chaque régate sont une occasion de mieux comprendre le vent, le plan d'eau et la dynamique d'un équipage.
 
 | Support | Rôle |
 |---|---|
 | ⛵ **Open 5.70** | Projet principal : Championnat de France Espoirs, GPEN, Spi Ouest-France |
 | 🧍 **ILCA 6** | Continuer la compétition et progresser seul à bord |
 | 🌍 **SB20** | Compétitions internationales en équipage |
-| 🪽 **Moth** | Découvrir la navigation à foil |
 
 **Palmarès choisi**
 

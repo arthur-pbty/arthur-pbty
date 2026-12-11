@@ -13,9 +13,8 @@
     <text x="52" y="178" font-size="92">ARTHUR PUECH—</text>
     <text x="52" y="270" font-size="92">BERTY<tspan fill="#f28f70">.</tspan></text>
   </g>
-  <g font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif">
-    <text x="420" y="262" font-size="34" fill="#1e252b">deux passions, un cap.</text>
-  </g>
+  <rect x="410" y="214" width="372" height="58" fill="#2447d8"/>
+  <text x="596" y="253" text-anchor="middle" font-family="'DM Mono', ui-monospace, Menlo, Consolas, monospace" font-size="22" letter-spacing="2" fill="#f9f6ee">DEUX PASSIONS, UN CAP</text>
   <circle cx="1040" cy="200" r="78" fill="#e7ec7b"/>
   <circle cx="1040" cy="200" r="78" fill="none" stroke="#1e252b" stroke-width="1.5"/>
   <g font-family="'DM Mono', ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#1e252b" text-anchor="middle" letter-spacing="1">
