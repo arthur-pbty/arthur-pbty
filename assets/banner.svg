@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Arthur Puechberty — deux passions, un cap">
+  <rect width="1200" height="400" fill="#f9f6ee"/>
+  <rect x="24" y="24" width="1152" height="352" fill="none" stroke="#1e252b" stroke-width="1.5"/>
+  <g font-family="'DM Mono', ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#1e252b" letter-spacing="1.5">
+    <text x="56" y="66">PORTFOLIO PERSONNEL · VOILE &amp; INFORMATIQUE</text>
+    <text x="1144" y="66" text-anchor="end">A/P — 00</text>
+    <text x="56" y="348">Arthur Puechberty / github.com/arthur-pbty</text>
+    <text x="1144" y="348" text-anchor="end">Open 5.70 · Rust · Proxmox</text>
+  </g>
+  <line x1="56" y1="84" x2="1144" y2="84" stroke="#1e252b" stroke-width="1"/>
+  <line x1="56" y1="322" x2="1144" y2="322" stroke="#1e252b" stroke-width="1"/>
+  <g font-family="'Space Grotesk', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-weight="700" fill="#2447d8" letter-spacing="-3">
+    <text x="52" y="178" font-size="92">ARTHUR PUECH—</text>
+    <text x="52" y="270" font-size="92">BERTY<tspan fill="#f28f70">.</tspan></text>
+  </g>
+  <g font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif">
+    <text x="420" y="262" font-size="34" fill="#1e252b">deux passions, un cap.</text>
+  </g>
+  <circle cx="1040" cy="200" r="78" fill="#e7ec7b"/>
+  <circle cx="1040" cy="200" r="78" fill="none" stroke="#1e252b" stroke-width="1.5"/>
+  <g font-family="'DM Mono', ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#1e252b" text-anchor="middle" letter-spacing="1">
+    <text x="1040" y="192">VOILE</text>
+    <text x="1040" y="216">× CODE</text>
+  </g>
+</svg>
