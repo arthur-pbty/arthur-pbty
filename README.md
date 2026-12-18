@@ -14,6 +14,7 @@
   <a href="https://portfolio.arthurp.fr"><img src="https://img.shields.io/badge/portfolio-voile_%26_code-1e252b?style=flat-square" alt="Portfolio"></a>
   <a href="https://homelab.arthurp.fr"><img src="https://img.shields.io/badge/homelab-en_direct-f28f70?style=flat-square" alt="Homelab"></a>
   <a href="https://regates.arthurp.fr"><img src="https://img.shields.io/badge/régates-depuis_2018-2447d8?style=flat-square" alt="Régates"></a>
+  <a href="https://plugins.arthurp.fr"><img src="https://img.shields.io/badge/plugins-Omarchy-f28f70?style=flat-square" alt="Plugins Omarchy"></a>
   <a href="https://links.arthurp.fr"><img src="https://img.shields.io/badge/tous_mes_liens-%E2%86%97-1e252b?style=flat-square" alt="Liens"></a>
 </p>
 
@@ -47,7 +48,7 @@ Sur l'eau, je cherche le bon choix au bon moment. Chaque entraînement et chaque
 
 ```console
 arthur@homelab ~ $ ls
-homelab/   sites/   ios-apps/   linux/
+homelab/   sites/   omarchy-plugins/   gant/   ios-apps/   linux/
 arthur@homelab ~ $ git status
 > Toujours en évolution_
 ```
@@ -66,15 +67,30 @@ Chacun est un **binaire Rust unique** (Axum), dans une image Docker distroless, 
 | [**portfolio.arthurp.fr**](https://portfolio.arthurp.fr) | Voile et informatique, mis en page comme un magazine | [portfolio](https://github.com/arthur-pbty/portfolio) |
 | [**regates.arthurp.fr**](https://regates.arthurp.fr) | Toutes mes régates depuis 2018, collectées chaque semaine depuis la FFVoile | [regates](https://github.com/arthur-pbty/regates) |
 | [**sailstats.arthurp.fr**](https://sailstats.arthurp.fr) | Le parcours de n'importe quel licencié FFVoile : stats, carte, Wrapped, story | [sailstats](https://github.com/arthur-pbty/sailstats) |
+| [**devstats.arthurp.fr**](https://devstats.arthurp.fr) | L'activité GitHub de n'importe quel développeur : stats, records, Wrapped à partager | [devstats](https://github.com/arthur-pbty/devstats) |
 | [**homelab.arthurp.fr**](https://homelab.arthurp.fr) | Mon serveur : matériel, réseau, services et état en direct | [homelab-vitrine](https://github.com/arthur-pbty/homelab-vitrine) |
 | [**links.arthurp.fr**](https://links.arthurp.fr) | Tous mes réseaux sur une page | [links](https://github.com/arthur-pbty/links) |
 | [**contact.arthurp.fr**](https://contact.arthurp.fr) | M'écrire, simplement | [contact](https://github.com/arthur-pbty/contact) |
 | [**clock.arthurp.fr**](https://clock.arthurp.fr) | Une horloge plein écran, lisible de loin | [clock](https://github.com/arthur-pbty/clock) |
+| [**gant.arthurp.fr**](https://gant.arthurp.fr) | Le gant qui joue à pierre, feuille, ciseaux : photos, vidéos et explications | [gant-vitrine](https://github.com/arthur-pbty/gant-vitrine) |
+| [**plugins.arthurp.fr**](https://plugins.arthurp.fr) | Le catalogue de mes plugins Omarchy | [plugins-vitrine](https://github.com/arthur-pbty/plugins-vitrine) |
 | [**sites.arthurp.fr**](https://sites.arthurp.fr) | Mon hébergeur de sites statiques (dépôt d'un dossier ou d'un zip) | [gestion-sites-static](https://github.com/arthur-pbty/gestion-sites-static) |
 
 ---
 
 ### `04 / PROJETS` — Du Rust au Swift, tout est open source
+
+**Plugins Omarchy** (QML, pour la barre du bureau) — présentés sur **[plugins.arthurp.fr](https://plugins.arthurp.fr)**
+- **[Navidrome Player](https://github.com/arthur-pbty/omarchy-navidrome)** — ma musique Navidrome / Subsonic : recherche, bibliothèque, favoris, radio, touches multimédias
+- **[WireGuard Homelab](https://github.com/arthur-pbty/omarchy-wireguard-homelab)** — le VPN de la maison, connecté tout seul et relancé quand le tunnel meurt
+- **[UGREEN NAS](https://github.com/arthur-pbty/omarchy-ugreen-nas)** — stockage, RAID, disques et conteneurs Docker du NAS, par SSH
+- **[Touchscreen Toggle](https://github.com/arthur-pbty/omarchy-touchscreen-toggle)** — couper ou rallumer l'écran tactile en un clic
+
+**Électronique**
+- **[gant-pierre-feuille-ciseau](https://github.com/arthur-pbty/gant-pierre-feuille-ciseau)** — un gant à capteurs de flexion contre un ordinateur qui lit le coup avant la fin du geste. Réalisé en une journée au hackathon de l'IUT de Bordeaux
+
+**Contributions intégrées**
+- **[Omaplug](https://github.com/fross100/omaplug/pull/56)** (icônes des plugins) · **[Omaprox](https://github.com/AndresSM415/omaprox/pull/10)** (lecture des fichiers sur un système traduit) · **[OmaConnect](https://github.com/jitendradara12/omaconnect/pull/35)** (compatibilité Qt 6.12)
 
 **Rust & Linux**
 - **[runapp](https://github.com/arthur-pbty/runapp)** — lanceur d'applications TUI : recherche floue, historique, calculatrice, mode dmenu
@@ -98,6 +114,7 @@ Chacun est un **binaire Rust unique** (Axum), dans une image Docker distroless, 
 <p>
   <img src="https://img.shields.io/badge/Rust-1e252b?style=flat-square&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/Swift-1e252b?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/QML-1e252b?style=flat-square&logo=qt&logoColor=white" alt="QML">
   <img src="https://img.shields.io/badge/C-1e252b?style=flat-square&logo=c&logoColor=white" alt="C">
   <img src="https://img.shields.io/badge/Python-1e252b?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/JavaScript-1e252b?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
