@@ -82,6 +82,7 @@ Chacun est un **binaire Rust unique** (Axum), dans une image Docker distroless, 
 
 **Plugins Omarchy** (QML, pour la barre du bureau) — présentés sur **[plugins.arthurp.fr](https://plugins.arthurp.fr)**
 - **[Navidrome Player](https://github.com/arthur-pbty/omarchy-navidrome)** — ma musique Navidrome / Subsonic : recherche, bibliothèque, favoris, radio, touches multimédias
+- **[Uptime Kuma Control](https://github.com/arthur-pbty/omarchy-uptime-kuma)** — mes services surveillés en direct : alertes regroupées, pannes connues ignorées, pause et maintenance
 - **[WireGuard Homelab](https://github.com/arthur-pbty/omarchy-wireguard-homelab)** — le VPN de la maison, connecté tout seul et relancé quand le tunnel meurt
 - **[UGREEN NAS](https://github.com/arthur-pbty/omarchy-ugreen-nas)** — stockage, RAID, disques et conteneurs Docker du NAS, par SSH
 - **[Touchscreen Toggle](https://github.com/arthur-pbty/omarchy-touchscreen-toggle)** — couper ou rallumer l'écran tactile en un clic
